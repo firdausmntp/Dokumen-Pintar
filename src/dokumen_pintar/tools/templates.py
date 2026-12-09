@@ -83,7 +83,7 @@ def _build_inline_images(
     """Resolve every path in ``inline_images`` through PathGuard and wrap as InlineImage."""
     if not inline_images:
         return {}
-    from docxtpl import InlineImage
+    from docform import InlineImage
     from docx.shared import Mm
 
     resolved: dict[str, Any] = {}
@@ -130,7 +130,7 @@ def _render(
 ) -> None:
     """Load ``template_path`` via docxtpl, render with the merged context, save."""
     try:
-        from docxtpl import DocxTemplate
+        from docform import DocxTemplate
     except ImportError as exc:  # pragma: no cover - hard dep
         raise HandlerError("docxtpl is required for template_render") from exc
 

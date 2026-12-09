@@ -53,7 +53,7 @@ dependencies = [
     "mammoth>=1.12",       # DOCX -> Markdown via mammoth + html2text
     "html2text>=2024.2",   # HTML -> Markdown post-processor
     "docxcompose>=2.1",    # section_merge with style/image preservation
-    "docxtpl>=0.20",       # Jinja2-style template_render
+    "docform>=1.1.0",       # Jinja2-style template_render
 ]
 
 [project.optional-dependencies]
